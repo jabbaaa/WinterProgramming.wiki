@@ -7,6 +7,7 @@ Classes we need:
 **## Book Stuff:**
 
 turtle: movement, pictures 
+
 songnode 
 
 **## Java Stuff:**
@@ -44,9 +45,7 @@ break;
       default:
 this.pic = new Picture ("Arrow.png");
 break;
-}
-
-
+ect...
            -types: 
               Damage + 1.75*dmg //I would do 2x but if you can stack multiple, it would be overpowered.
               Fire Dot(50% initial dmg/10seconds) + 1*dmg
