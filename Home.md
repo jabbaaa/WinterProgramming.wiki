@@ -48,7 +48,7 @@ thread
     default:
 
     this.pic = new Picture ("Arrow.png");
-    this.T_type = type;
+    this.T_type = "PHYSICAL";
 
     break;
 
