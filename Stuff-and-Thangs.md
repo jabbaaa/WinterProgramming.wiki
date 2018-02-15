@@ -18,6 +18,7 @@ runnable
 thread 
 
 **## Components:**
+
     Base (x, y, health)
        2nd constructor: Base (x, y, direction, health) // depending on the graphics we work with.
 
@@ -31,27 +32,40 @@ thread
                      (Set inside: damage,range (both based upon the type input.))
                      (this.type with an update method, will be important for swapping tower types.)
 
+**## Code:**Code blocks were not meant for this wiki lol!
+
 public void projectile(tower, target, type){ //starting location, target object, and type to calculate damage.
-             int x= tower.getX();
-             int y= tower.getY();
-             int Tx= target.getX();
-             int Ty= target.getY();
-             String type = type;
+int x= tower.getX();
+int y= tower.getY();
+int Tx= target.getX();
+int Ty= target.getY();
+String type = type;
+
 case type: //not 100% on this syntax, doing this in this text box :)
-     "Fire":
+
+"Fire":
+
 this.pic = new Picture ("FireArrow.png");
+
 break;
-      ...ect
-      default:
+...ect
+
+default:
+
 this.pic = new Picture ("Arrow.png");
+
 break;
+
 ect...
-           -types: 
-              Damage + 1.75*dmg //I would do 2x but if you can stack multiple, it would be overpowered.
-              Fire Dot(50% initial dmg/10seconds) + 1*dmg
-              Ice - Slow + 0.5*dmg 
-              Buff - Adds +50% dmg to all towers in an "+" grid
+
+types: 
+Damage + 1.75*dmg //I would do 2x but if you can stack multiple, it would be overpowered.
+Fire Dot(50% initial dmg/10seconds) + 1*dmg
+Ice - Slow + 0.5*dmg 
+Buff - Adds +50% dmg to all towers in an "+" grid
 
     
-    if(badguys.position == too close to the wall)
-        Wall.health = wall.health - badguys.damage
+if(badguys.position == too close to the wall)
+Wall.health = wall.health - badguys.damage
+
+## 
