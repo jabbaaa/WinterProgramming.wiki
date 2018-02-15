@@ -34,13 +34,13 @@ thread
     int y= tower.getY();
     int Tx= target.getX();
     int Ty= target.getY();
-    String type = type;
 
     case type: //not 100% on this syntax, doing this in this text box :)
 
     "Fire":
 
     this.pic = new Picture ("FireArrow.png");
+    this.T_type = type;
 
     break;
     ...ect
@@ -48,6 +48,7 @@ thread
     default:
 
     this.pic = new Picture ("Arrow.png");
+    this.T_type = type;
 
     break;
 
