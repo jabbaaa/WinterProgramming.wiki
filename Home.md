@@ -27,7 +27,7 @@ thread
                      (Set inside: damage,range (both based upon the type input.))
                      (this.type with an update method, will be important for swapping tower types.)
 
-**## Code:**Code blocks were not meant for this wiki lol!
+**## Code:** Disclaimer:Code blocks were not meant for this wiki and this was written here. 🤣 
 
     public void projectile(tower, target, type){ //starting location, target object, and type to calculate damage.
     int x= tower.getX();
