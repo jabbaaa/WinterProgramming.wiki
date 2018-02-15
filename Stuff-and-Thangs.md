@@ -1,9 +1,4 @@
 ### Welcome to the TEAM. 😅 
-
-Progamming Project Week 6 GitHub username is jabbaaa
-https://github.com/jabbaaa/WinterProgramming/invitations  is invite link
-Classes we need: 
-
 **## Book Stuff:**
 
 turtle: movement, pictures 
@@ -34,38 +29,37 @@ thread
 
 **## Code:**Code blocks were not meant for this wiki lol!
 
-public void projectile(tower, target, type){ //starting location, target object, and type to calculate damage.
-int x= tower.getX();
-int y= tower.getY();
-int Tx= target.getX();
-int Ty= target.getY();
-String type = type;
+    public void projectile(tower, target, type){ //starting location, target object, and type to calculate damage.
+    int x= tower.getX();
+    int y= tower.getY();
+    int Tx= target.getX();
+    int Ty= target.getY();
+    String type = type;
 
-case type: //not 100% on this syntax, doing this in this text box :)
+    case type: //not 100% on this syntax, doing this in this text box :)
 
-"Fire":
+    "Fire":
 
-this.pic = new Picture ("FireArrow.png");
+    this.pic = new Picture ("FireArrow.png");
 
-break;
-...ect
+    break;
+    ...ect
 
-default:
+    default:
 
-this.pic = new Picture ("Arrow.png");
+    this.pic = new Picture ("Arrow.png");
 
-break;
+    break;
 
-ect...
+    ect...
 
-types: 
-Damage + 1.75*dmg //I would do 2x but if you can stack multiple, it would be overpowered.
-Fire Dot(50% initial dmg/10seconds) + 1*dmg
-Ice - Slow + 0.5*dmg 
-Buff - Adds +50% dmg to all towers in an "+" grid
+    types: 
+    Damage + 1.75*dmg //I would do 2x but if you can stack multiple, it would be overpowered.
+    Fire Dot(50% initial dmg/10seconds) + 1*dmg
+    Ice - Slow + 0.5*dmg 
+    Buff - Adds +50% dmg to all towers in an "+" grid
 
     
 if(badguys.position == too close to the wall)
 Wall.health = wall.health - badguys.damage
-
-## 
+Thread.sleep(500);
